@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Roboto;
+    background-color: #100e14;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* HEADER */
+header {
+    background-color: #fff;
+    padding: 20px 0;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+img {
+    margin-right: 20px;
+    right: 20px;
+ }
+}
+
+div {
+    display: flex;
+    gap: 30px;
+}
+
+a {
+    font-weight: 400;
+    font-size: 16px;
+    letter-spacing: 0.42px;
+    color: #000000;
+    text-decoration: none;
+ }
+}
+/* HEADER */
+
+/* HERO */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 60px 0;
+    h1 {
+        font-weight: 400;
+        font-size: 63px;
+        letter-spacing: 2.88px;
+        color: #ffffff;
+    }
+
+    h2 {
+        font-weight: 400;
+        font-size: 28px;
+        letter-spacing: 0.42px;
+        color: #ffffffb2;
+        padding: 15px 0 50px 0;
+    }
+
+    button {
+        background-color: #ff4343;
+        color: #ffffff;
+        border: none;
+        padding: 10px 30px;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: 400;
+        font-size: 23px;
+        letter-spacing: 0.42px;
+    }
+
+    h3 {
+        font-weight: 400;
+        font-size: 14px;
+        letter-spacing: 0.42px;
+        color: #ffffff;
+    }
+}
+
+.hero-imgs {
+    position: relative;
+}
+
+.phone {
+    position: absolute;
+    right: 0;
+}
+/* HERO */
+
+.block {
+    width: 500px;
+    height: 400px;
+    background-color: rgba(255, 255, 255, 0.066);
+    border-radius: 20px;
+}
+
+.samsra {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    div {
+        color: #ffffff;
+
+    p {
+        color: #ffffff68;
+    }
+    }
+}
+
+.phone2 {
+    bottom: 20px;
+    width: 431px;
+    height: 664px;
+}
+
+.enrich {
+    display: flex;
+    align-items: center;
+    gap: 200px;
+
+div {
+    color: #ffffff;
+    }
+
+    p {
+        color: rgba(252, 253, 253, 0.492);
+
+    }
+
+    span {
+        color: #ffffff;
+    }
+}
+
+.enrich2 {
+    display: flex;
+
+    h1 {
+        color: #ffffff;
+    }
+}
+
+.block {
+    display: flex;
+    align-items: center;
+}
+
